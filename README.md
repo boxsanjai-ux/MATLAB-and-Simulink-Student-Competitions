@@ -1,48 +1,61 @@
-# MATLAB and Simulink Student Competitions
+# WEEK 1 – LEARNING LOG
+## Challenge 61: MATLAB and Simulink Student Competitions
 
-A collection of MATLAB and Simulink projects created for student competitions, engineering challenges, and technical experiments.
+**Domain:** AI & Data Intelligence  
+**Platform:** MathWorks  
+**Week:** 1 (Days 1–5)
 
-## About
+### Day 1 – Python Baseline Assessment
+- Completed an initial Python programming assessment.
+- Reviewed basic programming and logical thinking.
+- Evaluated my understanding of data literacy.
+- Identified areas that require further practice.
 
-This repository is intended to organize competition submissions and shared resources in a clear, reproducible format. Each project should document its objective, setup requirements, implementation approach, and results.
+### Day 2 – Development Environment Setup
+- Set up Python programming environment.
+- Installed and opened Jupyter Notebook.
+- Installed Git for version control.
+- Verified the environment by executing a basic Python program.
 
-## Getting Started
+### Day 3 – Python Programming Fundamentals
+- Practised variables and different data types.
+- Learned basic input and output statements.
+- Performed arithmetic operations using Python.
+- Executed simple Python programs.
 
-### Prerequisites
+### Day 4 – Conditional and Loop Exercises
+- Practised if, if-else and nested conditions.
+- Learned for and while loops.
+- Worked through five programming exercises.
+- Tested outputs and corrected programming errors.
 
-- MATLAB
-- Simulink
-- Any additional MATLAB Add-Ons or toolboxes listed by a project
+### Day 5 – GitHub and Baseline Results
+- Created a GitHub repository for learning activities.
+- Practised basic Git commands.
+- Recorded Python baseline assessment results.
+- Organised programming exercises for future reference.
 
-Open MATLAB, navigate to the repository directory, and run the entry script or open the associated Simulink model for a project.
+### Skills and Knowledge Gained
+- Developed basic Python programming skills.
+- Improved logical thinking and problem-solving.
+- Understood variables and data types.
+- Learned conditional statements and looping.
+- Gained introductory knowledge of data literacy.
+- Understood basic Git and GitHub operations.
 
-## Repository Structure
+### Challenges Faced
+- Understanding Python syntax and programming logic.
+- Correcting errors in conditional statements.
+- Practising loops with different conditions.
+- Configuring Python and Jupyter Notebook.
+- Understanding basic Git commands.
 
-```text
-MATLAB-and-Simulink-Student-Competitions/
-├── README.md
-└── projects/
-    └── <competition-name>/
-        ├── README.md
-        ├── main.m
-        └── model.slx
-```
+### Conclusion
+During Week 1, I established my programming baseline and developed basic knowledge of Python, logic and data literacy. I configured the development environment, completed introductory programming exercises and created a GitHub repository to maintain my learning progress.
 
-The structure above is a suggested layout. Project folders should include enough documentation for another student to run and understand the submission.
-
-## Contributing
-
-Contributions are welcome. For each project:
-
-1. Create a dedicated folder under `projects/`.
-2. Include setup steps and required MATLAB toolboxes.
-3. Document how to run the project and reproduce the results.
-4. Avoid committing generated files or large binaries unless they are necessary.
-
-## License
-
-A license has not yet been added. Add a license before reuse or redistribution of this repository's content.
-
-## Author
-
-Maintained by [boxsanjai-ux](https://github.com/boxsanjai-ux).
+### Next Week's Planned Work
+- Practise advanced Python programming concepts.
+- Improve logical thinking and data-handling skills.
+- Learn introductory MATLAB programming.
+- Explore basic Simulink concepts and simulations.
+- Upload additional exercises and results to GitHub.
